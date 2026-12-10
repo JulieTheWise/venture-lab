@@ -1,1 +1,11 @@
 # venture-lab
+Welcome to the VISST venture lab website's code repo!
+
+If you find any bugs or bad design, feel free to make an issue.
+
+This is all the source code used in the website. We use [Tailwindcss](tailwindcss.com) as our css framework, and assemble stuff using the fish scripting language.
+
+Contributers are:<br>
+@JulieTheWise (Coordinator I guess? Also does code)<br>
+@MaximumG9 (Technical and UX)<br>
+@K (Market research, communications, and UI)
