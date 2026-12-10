@@ -8,4 +8,4 @@ This is all the source code used in the website. We use [Tailwindcss](tailwindcs
 Contributers are:<br>
 @JulieTheWise (Coordinator I guess? Also does code)<br>
 @MaximumG9 (Technical and UX)<br>
-@K (Market research, communications, and UI)
+@Kenji (Market research, communications, and UI)

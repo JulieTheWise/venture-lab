@@ -173,9 +173,6 @@
   .inset-0 {
     inset: 0px;
   }
-  .m-0 {
-    margin: 0px;
-  }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
@@ -245,11 +242,29 @@
   .bg-purple-400 {
     background-color: var(--color-purple-400);
   }
+  .bg-\[url\(\/dev\/src\/img\/squigle\.svg\)\] {
+    background-image: url(/dev/src/img/squigle.svg);
+  }
+  .bg-contain {
+    background-size: contain;
+  }
+  .bg-size-\[10em\] {
+    background-size: 10em;
+  }
+  .bg-size-\[100\%\] {
+    background-size: 100%;
+  }
   .bg-center {
     background-position: center;
   }
-  .p-0 {
-    padding: 0px;
+  .bg-position-\[20\%\] {
+    background-position: 20%;
+  }
+  .bg-position-\[30\%\] {
+    background-position: 30%;
+  }
+  .bg-no-repeat {
+    background-repeat: no-repeat;
   }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
@@ -285,7 +300,7 @@
 }
 @layer utilities;
 .bg-dots {
-  background-image: url("/dev/src/img/e.svg");
+  background-image: url("/dev/src/img/dot.svg");
   background-size: 20px;
   background-repeat: repeat;
 }
