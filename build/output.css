@@ -170,6 +170,9 @@
   .absolute {
     position: absolute;
   }
+  .static {
+    position: static;
+  }
   .inset-0 {
     inset: 0px;
   }
@@ -182,11 +185,11 @@
   .ml-\[20\%\] {
     margin-left: 20%;
   }
+  .contents {
+    display: contents;
+  }
   .flex {
     display: flex;
-  }
-  .table {
-    display: table;
   }
   .size-fit {
     width: fit-content;
@@ -198,14 +201,8 @@
   .h-fit {
     height: fit-content;
   }
-  .w-1 {
-    width: var(--spacing);
-  }
   .w-1\/2 {
     width: calc(1 / 2 * 100%);
-  }
-  .w-1\/3 {
-    width: calc(1 / 3 * 100%);
   }
   .w-full {
     width: 100%;
@@ -213,14 +210,8 @@
   .flex-1 {
     flex: 1;
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .transform {
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
-  }
-  .resize {
-    resize: both;
   }
   :where(.space-x-4 > :not(:last-child)) {
     --tw-space-x-reverse: 0;
@@ -235,30 +226,17 @@
   .rounded-full {
     border-radius: calc(infinity * 1px);
   }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
-  }
   .bg-purple-400 {
     background-color: var(--color-purple-400);
   }
-  .bg-\[url\(\/dev\/src\/img\/squigle\.svg\)\] {
-    background-image: url(/dev/src/img/squigle.svg);
+  .bg-\[url\(squigle\.svg\)\] {
+    background-image: url(squigle.svg);
   }
   .bg-contain {
     background-size: contain;
   }
-  .bg-size-\[10em\] {
-    background-size: 10em;
-  }
-  .bg-size-\[100\%\] {
-    background-size: 100%;
-  }
   .bg-center {
     background-position: center;
-  }
-  .bg-position-\[20\%\] {
-    background-position: 20%;
   }
   .bg-position-\[30\%\] {
     background-position: 30%;
@@ -266,14 +244,8 @@
   .bg-no-repeat {
     background-repeat: no-repeat;
   }
-  .px-3 {
-    padding-inline: calc(var(--spacing) * 3);
-  }
   .px-5 {
     padding-inline: calc(var(--spacing) * 5);
-  }
-  .py-1 {
-    padding-block: var(--spacing);
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
@@ -289,13 +261,6 @@
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
-  }
-  .underline {
-    text-decoration-line: underline;
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
 }
 @layer utilities;
@@ -329,19 +294,9 @@
   inherits: false;
   initial-value: 0;
 }
-@property --tw-border-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;
-}
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
 }
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
@@ -352,9 +307,7 @@
       --tw-skew-x: initial;
       --tw-skew-y: initial;
       --tw-space-x-reverse: 0;
-      --tw-border-style: solid;
       --tw-font-weight: initial;
-      --tw-outline-style: solid;
     }
   }
 }

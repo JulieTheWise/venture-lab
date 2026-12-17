@@ -1,4 +1,10 @@
 #!/usr/bin/fish
+# To run perodically use
+#
+# while true 
+# 	find src | entr -d ./compile.fish
+# end
+
 
 rm -r build
 
@@ -16,3 +22,5 @@ for snippet in $snippets
 		sed -i -e "/<%$snippet>/{ r src/snippets/$snippet" -e "d }" $page
 	end
 end
+
+tailwindcss -i src/private/input.css -o build/output.css
