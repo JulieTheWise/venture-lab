@@ -4,7 +4,7 @@ rm -r build
 
 mkdir build
 
-cp -r src/public/* build/
+cp src/public/** build/
 
 set pages (ls build/**.html)
 
