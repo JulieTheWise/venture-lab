@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --drop-shadow-md: 1px 35px 35px rgba(100, 0, 0, 1); 
+  --drop-shadow-md: 35px 35px 35px rgba(255, 255, 255, 0.8); 
 }
 
 @layer utilities;

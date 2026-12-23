@@ -10,9 +10,9 @@ rm -r build
 
 mkdir build
 
-cp src/public/** build/
-
 tailwindcss -i src/private/input.css -o build/output.css
+
+cp src/public/** build/
 
 set pages (ls build/**.html)
 

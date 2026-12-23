@@ -16,7 +16,7 @@
     --text-6xl--line-height: 1;
     --font-weight-bold: 700;
     --font-weight-black: 900;
-    --drop-shadow-md: 1px 35px 35px rgba(100, 0, 0, 1);
+    --drop-shadow-md: 35px 35px 35px rgba(255, 255, 255, 0.8);
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
   }
@@ -279,7 +279,7 @@
     font-weight: var(--font-weight-bold);
   }
   .drop-shadow-md {
-    --tw-drop-shadow-size: drop-shadow(1px 35px 35px var(--tw-drop-shadow-color, rgba(100, 0, 0, 1)));
+    --tw-drop-shadow-size: drop-shadow(35px 35px 35px var(--tw-drop-shadow-color, rgba(255, 255, 255, 0.8)));
     --tw-drop-shadow: drop-shadow(var(--drop-shadow-md));
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
   }
