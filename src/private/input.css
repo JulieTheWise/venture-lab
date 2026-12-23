@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@theme {
+  --drop-shadow-md: 1px 35px 35px rgba(100, 0, 0, 1); 
+}
+
 @layer utilities;
 .bg-dots {
     background-image: url("dot.svg");

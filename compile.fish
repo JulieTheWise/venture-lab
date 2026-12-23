@@ -12,6 +12,8 @@ mkdir build
 
 cp src/public/** build/
 
+tailwindcss -i src/private/input.css -o build/output.css
+
 set pages (ls build/**.html)
 
 set snippets (cd src/snippets && ls **)
@@ -22,5 +24,3 @@ for snippet in $snippets
 		sed -i -e "/<%$snippet>/{ r src/snippets/$snippet" -e "d }" $page
 	end
 end
-
-tailwindcss -i src/private/input.css -o build/output.css
